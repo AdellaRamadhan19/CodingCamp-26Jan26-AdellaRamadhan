@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mountcak</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <img src="assets/logo/logo.svg" alt="Mountcak Logo" class="logo" />
+
+        <ul class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="profile.html">Our Profile</a></li>
+          <li><a href="#collaboration">Portfolio</a></li>
+          <li><a href="#message">Message Us</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="home" class="hero">
+      <div
+        class="hero-slide active"
+        style="background-image: url(&quot;assets/image/bg-1.jpg&quot;)"
+      >
+        <div class="hero-content">
+          <h1>Hi <span id="userName">Explorer</span>, Welcome to Mountcak</h1>
+          <p>Find your mountain in Indonesia</p>
+        </div>
+      </div>
+
+      <div
+        class="hero-slide"
+        style="background-image: url(&quot;assets/image/bg-2.jpg&quot;)"
+      >
+        <div class="hero-content">
+          <h1>Discover Indonesian Mountains</h1>
+          <p>Nature, culture, and adventure</p>
+        </div>
+      </div>
+
+      <div
+        class="hero-slide"
+        style="background-image: url(&quot;assets/image/bg-3.jpg&quot;)"
+      >
+        <div class="hero-content">
+          <h1>Prepare Before You Climb</h1>
+          <p>Safety and route information</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="collaboration" class="collaboration">
+      <h1>Our Collaboration</h1>
+
+      <div class="logo-slider">
+        <div class="logo-item">
+          <img src="assets/logo/logo-jateng.png" alt="Jawa Tengah" />
+        </div>
+        <div class="logo-item">
+          <img src="assets/logo/logo-jatim.png" alt="Jawa Timur" />
+        </div>
+        <div class="logo-item">
+          <img src="assets/logo/wonderful.png" alt="Wonderful Indonesia" />
+        </div>
+        <div class="logo-item">
+          <img src="assets/logo/kemenpar.png" alt="Kemenpar" />
+        </div>
+        <div class="logo-item">
+          <img src="assets/logo/perhutani.png" alt="perhutani" />
+        </div>
+      </div>
+    </section>
+
+    <section id="message" class="message-us">
+      <div class="message-container">
+        <div class="message-image">
+          <img src="assets/image/hike.jpg" alt="Message Us" />
+        </div>
+
+        <div class="message-form">
+          <h2>Message Us</h2>
+
+          <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" />
+            <input type="email" id="email" placeholder="Your Email" />
+            <textarea id="messageText" placeholder="Your Message"></textarea>
+            <button type="submit">Send</button>
+          </form>
+
+          <div id="formResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© 2026 Mountcak. Explore Responsibly.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
